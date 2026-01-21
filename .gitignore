@@ -1,1 +1,21 @@
-node_modules 
+# Credentials
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Selenium
+*.log
+
+# Data outputs
+*.xlsx
+*.csv
+
+# LLM / Models
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
